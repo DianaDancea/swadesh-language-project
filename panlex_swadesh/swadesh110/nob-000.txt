@@ -1,0 +1,110 @@
+all	alle	alt	hver
+aske
+bark	never
+buk	mage
+stor
+fugl
+bite
+svart
+blod	blud
+bEin	bein	ben
+briN3	brist	bryst
+brenne
+negl
+sky
+kald
+kom3	kome	komme
+de	dø
+h3nd	hund
+drik3	drike	drikke
+tørr
+er3	ere	øre
+jord
+ete	spise
+egg
+ey3	eye	øye
+fett
+fjær	fjør
+ild	varme
+fisk
+fly
+fot
+f3l	f3lt	full
+gi
+bra	god
+grønn
+hår
+hond	hånd
+hode	hue
+her3	here	høre	lit3
+hjerte
+hon	horn
+jeg	yEi	yeg
+drepe
+kne
+vite
+blad	blod	lauv	løv
+ligge
+lev3r	lever
+lang
+l3s	lus
+kar	mann
+flere	mange
+kjøtt
+måne
+bErg	fjell	fyel	fy~El
+munn
+navn	tittel
+hals	nakke
+ni	ny
+nat	natt	not
+nes3	nese
+ei	ikke
+En	Et	ei	en	ett
+mEnesk3	meneske	menneske	person
+regn	regne
+rød
+sti	vEi	vei
+rot
+rund
+sand
+si
+se
+frø	sæd
+sitte
+Sin	h3d	hud	skinn
+sove
+lille	liten	små
+røyk
+stå
+sCErn3	stjerne	styerna	styerne	sty~Ern3
+stEin	stein	sten
+sol
+svømme
+hale	svans
+den	det
+denne	dette	disse
+d3	du
+t3N3	tuNe	tunge
+tan	tann	ton
+tre
+to	tu
+gå
+lun	varm
+van	vann	von
+oss	vi
+hva
+hvit
+hvem
+kvinne	kvinnfolk
+gul
+fjern	langt
+tung
+nær	nære	nærme
+salt
+kort	stutt
+orm	slange
+tynn
+vind
+makk	mark	orm
+år

@@ -1,0 +1,110 @@
+all	alle	alt
+oske
+bork	never
+buk	mage
+stor
+fugl
+bita
+svart
+blod
+bein
+bryst
+
+
+sky
+kald
+koma
+døy
+hund
+drikka
+turr	tørr
+øyre
+jord
+eta	spisa
+egg
+auga
+
+fjør
+eld
+fisk
+fly	flyga
+fot
+full
+gje	gjeva
+bra	god
+grøn
+hår
+
+hovud
+høyra
+hjarta
+horn
+eg
+drepa
+kne
+veta
+blad	lauv
+
+lever
+lang
+lus
+kall	kar	mann
+mange
+
+måne
+fjell
+munn
+namn
+hals	nakke
+ny
+natt
+nase
+ei	ikkje
+ei	ein	eitt
+menneske	menneskje
+regna
+raud
+veg
+rot
+rund
+sand
+seia
+sjå
+frø	sæd
+sitja
+hud	skinn
+sova
+lille	liten	små	vesle
+røyk
+
+stjerne
+stein
+sol
+symja
+hale
+den	det
+denne	desse	dette
+du
+tunge
+tann	tonn
+tre
+to
+ganga	gå
+logn	varm
+vatn
+me	vi
+kva
+kvit
+kven
+kvinne	kvinnfolk
+gul
+langt
+tung
+nær	nære
+salt
+kort	stutt
+orm	slange
+tunn	tynn
+vind
+makk	orm
+år

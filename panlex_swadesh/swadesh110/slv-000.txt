@@ -1,0 +1,110 @@
+vsak	vse
+pepel
+skorja
+trebuh
+velik
+ptica
+gristi
+črn
+kri
+kost
+grudi	prsi
+
+
+oblak
+hladen	mrzel
+prihayati	priti
+umirati	umreti
+pEs	pes
+piti
+suh
+uho
+zemlja
+jesti
+jajce
+oko
+
+pero
+oga5	ogenj
+riba
+leteti
+stopalo
+poln
+dajati
+dober
+zelen
+lasje
+roka
+glava
+sliSati	slišati	čuti
+srce
+rog
+jaz	yaz
+ubiti
+koleno
+vedeti
+list
+
+jetra	yetra
+dolg
+uS	uš
+moški
+mnogo	veliko
+
+luna	mesec
+gora	planina
+usta
+ime	naslov
+vrat
+nov
+noC	noč
+nos
+ne
+EdEn	ena
+oseba	človek
+dež
+rdeč
+cesta	pot	stEza
+koren
+okrogel
+pesek
+reči
+vidEti	videti
+seme
+sedeti
+koZa	koža
+spati
+majhen
+dim
+
+zvezda
+kamEn	kamen
+soncE	sonce
+plavati
+rep
+ta	to
+ta	to
+ti
+jezik	yEzik
+zob
+drEvo	drevo
+dva	dve
+hoditi
+topel
+voda
+mi
+kaj
+bel
+kdo
+ženska
+rumen
+daljen
+težek
+bližnji
+sol
+kratek
+kača
+tanek
+veter
+črv
+leto

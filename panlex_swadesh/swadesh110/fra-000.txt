@@ -1,0 +1,110 @@
+chaque	tous	tout
+cendre	cendres
+écorce
+abdomen	estomac	ventre
+grand	grandeur de taille	gros
+oiseau
+mordre
+noir	noircir
+sang
+os
+mamelle	poitrine	sein
+
+griffe
+nuage	nue
+avoir froid	froid
+venir	venir de
+mort	mourir
+chien
+boire
+sec
+oreille
+sol	terre
+manger
+oeuf	œuf
+oeil	œil
+
+plume
+feu
+poisson
+voler
+pied
+plein
+donner
+bon
+vert
+cheveu	cheveux	poil
+droit	main	main gauche
+chef	tête
+entendre	ouïr
+coeur	cœur
+corne
+je	moi
+chasser	tuer
+genou
+connaître	savoir
+feuille
+se coucher
+foie
+langue	long
+pou
+homme
+beaucoup	maint	plusieurs
+chair
+lune
+colline	mont	montagne
+bouche
+nom	titre
+cou	nuque
+neuf	nouveau
+nuit
+nez
+ne pas	ne…pas
+un	une
+homme	humain	personne	être humain
+pluie
+faire rouge	rouge
+chemin	route
+racine
+rond	ronde
+sabble	sable
+dire
+voir
+grain	graine	semence
+s’asseoir
+cuir	peau
+dormir
+petit	petitesse
+fumée
+
+étoile
+pierre	roc	rocher
+soleil
+nager
+queue
+ce	ce-là	cela	celui-là	cet	cette
+ce	ce -ci	ceci	cet	cette
+tu	vous
+langue
+dent
+arbre
+deux
+marcher	se promener
+assez chaud	chaud	tiède
+eau
+nous
+quoi
+blanc	blancheur	blanchir
+qui
+femme
+jaune
+distant	loin	lointain	éloigné
+lourd
+proche	près
+sel
+court	devenir court
+couleuvre	serpent
+maigre	mince
+vent
+ver	ver de terre
+an	année

@@ -1,0 +1,110 @@
+každý	všetko
+popol
+kôra
+brucho
+veľký
+vták
+hrýzť	uhryznúť
+čierny
+krv
+kosT	kosť
+hruT	prsia
+
+
+mrak	oblak
+chladný	studený
+dôjsť	pris	prísť
+umierať	zomrie
+pes
+pi	piť
+suchý
+ucho	uxo
+zem
+jesť
+vajce
+oko
+
+pero
+ohe5	oheň
+riba	ryba
+letieť
+chodidlo
+plni	plný
+dať
+dobrý
+zelený
+vlasy
+ruka
+hlava
+mať sluch	poCu	počuť	čuť
+srdce
+roh
+ja	ya
+usmrtiť	zabiť
+koleno
+vedieť
+list
+
+peCe5	pečeň
+dlhý
+voS	voš
+muž
+mnoho	veľa
+
+mesiac
+hora	vrch	vrx~
+ústa
+meno	titul
+krk
+novi	nový
+noc
+nos
+nie
+jeden	yeden
+Clovek	osoba	človek
+dážď
+červený
+cesta	xodnik
+koreň
+guľatý	okrúhly
+piesok
+hovoriť	povedať
+vidie	vidieť
+semeno
+sedieť
+koZa	koža
+spať
+malý
+dym
+
+hviezda
+kame5	kameň
+slnko
+plávať
+chvost
+ten	to	tá
+tento	toto	táto
+ti	ty
+jazyk	yazik
+zub
+strom
+dva
+chodiť	ísť
+teplý
+voda
+mi	my
+čo
+biely
+kto
+žena
+žltý
+ďaleký
+ťažký
+blízky	neďaleký
+soľ
+krátky
+had
+tenký
+vietor
+červ	červík
+rok

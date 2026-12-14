@@ -1,0 +1,110 @@
+alla	allt	var	varje
+aska
+bark
+mage
+stor
+fågel
+bita
+svart
+blod	bl~ud
+ben
+brEst	bröst
+
+klo	klösa	riva
+moln	sky
+kall
+komE	komma
+de	dö	död
+h3nd~	hund
+dricka	drikE
+torr
+3rE	öra
+jord	land
+äta
+ägg
+3gE	öga
+
+fjäder
+eld
+fisk
+flyga
+fot
+f3l	full
+ge	giva
+bra	god	snäll
+grön
+hår
+hEnd~	hand
+huvud
+hurE	höra
+hjärta
+horn	hun
+jag	yog
+dräpa	döda
+knE	knä
+känna	veta
+blad	lev	löf	löv
+ligga
+lev3r	lever
+lång
+lus
+man
+mycket	många
+kött
+måne
+backe	berg	fjäll	kulle
+mun
+nEmn	namn
+hals	nacke
+ni	ny
+nEt	natt
+nEsE	näsa
+ej	inte
+en	et	ett
+mEniSxE	menniska	människa
+regn
+röd
+stig	väg
+rot
+rund
+sand
+säga
+se
+frö
+sitta
+Sx~in	hud	hudar	skinn
+sova	sömn
+liten	små
+rök
+
+Sx~EnE	stjärna
+klippa	sten
+sol	sul
+simma
+svans
+det där
+det här
+du
+t3NE	tunga
+tEnd~	tand
+trEd	träd
+tv~o	två
+gå
+varm
+vEt3n	vatten
+vi
+vad
+hvit	vit
+vem
+kvinna
+gul
+fjärran	långt bort	långt borta
+tung
+nära
+salt
+kort
+orm	snok
+tunn
+vind
+mask
+år

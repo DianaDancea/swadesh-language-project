@@ -1,0 +1,110 @@
+cada	todo	tudo
+cinza	cinzas
+casca	cortiça
+barriga	ventre
+grande
+ave	pássaro
+morder
+negro	preto
+sa*x3	sangue
+osso	osu
+mama	peito	saiuS	seio
+
+garra
+nuvem
+frio	frígido
+vir
+morrer	morto	mur
+cachorro	cão	ka*u*
+b3b	beber	tomar
+enxuto	seco	árido
+oraLa	orelha	ouvido
+terra	terreno
+comer
+ovo
+oLu	olho
+
+pena	pluma
+fogo	fogu	lume
+paiS3	peix	peixe
+voar	volar
+pé
+Seyu	cheio	completo	pleno
+dar
+bom
+verde
+cabelo	pelo	pêlo
+ma*u	mão
+cabeça
+ouvir	ov
+coração
+Sifr3	chifre	corno
+eu
+caçar	matar
+ZuaLu	joelho
+saber
+foLa	folha
+deitar-se
+fixa8u	fígado
+comprido	longo
+pioLu	piolho
+homem
+muito	muitos
+carne
+lua
+mo*ta5a	montanha	monte	morro
+boca
+nom3	nome	título
+colo	nuca	pescoço
+novo	novu
+noite	noyt3
+nariS	nariz
+não
+u*	um	uma
+homem	humano	pErzon	pessoa	ser humano
+chuva
+rubro	vermelho
+caminho	estrada	se*da	via
+raiz
+redondo
+areia
+dizer
+ver
+semente
+estar sentado	sentar	sentar-se
+couro	cútis	pEl3	pele
+dormir
+pequeno
+fumaça	fumo
+
+3Strela	estrela
+calhau	pEdra	pedra	rocha
+sol
+nadar
+cauda	rabo
+aquela	aquele	aquilo	essa	esse
+esta	este	isto
+tu	você
+li*gua	língua
+de*t3	dente
+Ervur3	árvore
+doiS	dois	duas
+andar	caminhar	passear
+cálido	quente
+Egw~a	água
+noS	nós
+o que	que	qué	quê
+branco
+quem
+mulher
+amarelo
+distante	longe	longinquo	longínquo
+pesado
+perto	próximo	próximo &amp
+sal
+curto
+cobra	serpe	serpente
+delgado	fino	magro	ténue	tênue
+vento
+lombriga	minhoca	verme
+ano

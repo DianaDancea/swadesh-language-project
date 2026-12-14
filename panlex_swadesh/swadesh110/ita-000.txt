@@ -1,0 +1,110 @@
+ogni	tutto
+cenere	ceneri
+corteccia	scorza
+pancia	ventre
+grande	grosso
+uccello
+mordere
+nero
+saNgwe	sangue
+osso
+pEtto	petto	seno
+
+artiglio	grinfia
+nube	nuvola
+freddo
+vEn	venire
+mor	morire	morto
+cane	kane
+bere
+asciutto	secco
+orecchio	orekkyo
+terra
+mangiare
+uovo
+occhio	okkyo
+
+piuma
+fuoco	fwoko
+peSe	pesce
+volare
+piede
+pieno	pyEno
+dare
+buono
+verde
+capelli	capello	pelo
+mano
+capo	testa
+sentire	ud	udire
+cuore
+corno	korno
+io
+cacciare	uccidere
+ginocchio	jinokkyo
+sapere
+foLa	foglia
+sdraiarsi
+fegato
+lungo
+pidocchio	pidokky~o
+uomo
+molti	molto
+carne
+luna
+collina	monta5a	montagna	monte
+bocca
+nome	titolo
+collo	nuca
+nuovo	nwovo
+notte
+naso
+non
+un	una	uno
+essere umano	persona	umano	uomo
+pioggia
+rosso
+sentyaro	strada	strata	via
+radice
+rotondo	tondo
+rena	sabbia
+dire
+ved	vedere
+seme	semente	semi
+sedere	sedersi
+cute	pElle	pelle
+dormire
+piccolo
+fumo
+
+stella
+pietra	pyEtra	sasso
+sole
+nuotare
+coda
+quella	quello
+questa	questo
+Lei	tu
+liNgwa	lingua
+dante	dente
+albero
+due
+andare	camminare
+caldo	tiepido
+acqua	akwa
+noi
+che
+bianco
+chi
+donna	femmina
+giallo
+distante	lontano
+pesante
+vicino
+sale
+corte	corto
+serpe	serpente
+magro	sottile
+vento
+lombrico	verme
+anno

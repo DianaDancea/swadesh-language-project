@@ -1,0 +1,16 @@
+PanLex is a project of The Long Now Foundation, and provides CSV and JSON
+snapshots of the PanLex Database, PanLex Lite, and the PanLex Swadesh Lists
+(“the Data”) under the CC0 1.0 Universal License
+(https://creativecommons.org/publicdomain/zero/1.0/). You can copy, modify, and
+distribute the Data, even for commercial purposes, all without asking
+permission.
+
+When using PanLex data or referring to PanLex, please cite either the website
+(http://panlex.org) or the following paper:
+
+Kamholz, David, Jonathan Pool, and Susan M. Colowick. 2014. PanLex: Building a
+Resource for Panlingual Lexical Translation. Proceedings of the 9th
+International Conference on Language Resources and Evaluation (LREC 2014).
+http://www.lrec-conf.org/proceedings/lrec2014/pdf/1029_Paper.pdf
+
+Please direct all inquiries to <info@panlex.org>.
