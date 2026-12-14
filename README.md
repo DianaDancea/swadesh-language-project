@@ -142,4 +142,4 @@ The full reference list, including the historical sources for each case study, i
 
 ## Acknowledgements
 
-Thank you to my advisor, Dr. Radleigh Santos, for his help with this research project, and to Sigma Xi for the opportunity to present it.
+Thank you to my advisor, Dr. Radleigh Santos, for his help with this research project. I can whole heartedly say that this project is what introduced me to data science and started my love of the field.
